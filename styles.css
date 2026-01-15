@@ -1,0 +1,223 @@
+/* Reset some default styles */
+body, h1, h2, h3, p, ul, li {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'MapleStory', Arial, sans-serif;
+  line-height: 1.6;
+  background-image: url('./img/bg4.png'); /* 백그라운드 이미지 추가 */
+  background-size: cover; /* 백그라운드 이미지가 전체를 덮도록 설정 */
+  background-repeat: no-repeat; /* 이미지 반복하지 않음 */
+  background-attachment: fixed; /* 스크롤 시 이미지 고정 */
+}
+
+header {
+  background-color: rgba(253, 255, 189, 0.8); /* 배경색을 반투명으로 변경 */
+  color: #35BF9E;
+  padding: 1rem;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 5rem;
+}
+
+nav ul {
+  list-style: none;
+}
+
+nav ul li {
+  display: inline;
+  margin-right: 1rem;
+}
+
+nav ul li:last-child {
+  margin-right: 0;
+}
+
+nav a {
+  color: #000;
+  text-decoration: none;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.featured-post {
+  display: flex;
+  align-items: center;
+}
+
+.featured-post img {
+  max-width: 50%;
+  margin-right: 2rem;
+}
+
+.post-info h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.read-more {
+  display: inline-block;
+  background-color: #FDFFBD; /* 배경색을 반투명으로 변경 */
+  color: #fff;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.blog-posts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 2rem;
+}
+
+.blog-post {
+  /* Blog post card styles go here */
+}
+
+footer {
+  background-color: #FDFFBD; /* 배경색을 반투명으로 변경 */
+  color: #000;
+  text-align: center;
+  padding: 1rem;
+}
+
+.sidebar {
+  flex: 1;
+  padding: 1rem;
+  background-color: rgba(242, 242, 242, 0.8); /* 배경색을 반투명으로 변경 */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 100px;
+  right: 0;
+  width: 250px;
+}
+
+.sidebar h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin-bottom: 0.5rem;
+}
+
+.slideshow {
+  max-width: 100%;
+  overflow: hidden;
+  position: relative;
+  white-space: nowrap;
+}
+
+.slideshow img {
+  width: 100%;
+  height: auto;
+  display: inline-block;
+  opacity: 0;
+  transition: transform 1s ease-in-out, opacity 1s ease-in-out;
+}
+
+.slideshow img.active {
+  opacity: 1;
+}
+
+@font-face {
+  font-family: 'MapleStory';
+  src: url('WooriMelon-Regular.ttf') format('truetype');
+}
+
+body {
+  font-family: 'MapleStory', Arial, sans-serif;
+}
+
+.post-form {
+  margin-top: 2rem;
+}
+
+.post-form h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.post-form input,
+.post-form textarea {
+  display: block;
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+#post-container {
+  margin-top: 2rem;
+}
+
+.post {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.weekly-schedule {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2rem;
+}
+
+.weekly-schedule th, .weekly-schedule td {
+  padding: 1rem;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+.weekly-schedule th {
+  background-color: rgba(242, 242, 242, 0.8); /* 배경색을 반투명으로 변경 */
+  font-size: 1.2rem;
+}
+
+.weekly-schedule td {
+  font-size: 1rem;
+}
+
+video {
+  width: 20%;
+  height: auto;
+}
+</style>
+</head>
+<body>
+  <header>
+    <h1>My Website</h1>
+  </header>
+  <main>
+    <video id="myVideo" controls autoplay loop muted>
+      <source src="./video/ost.webm" type="video/webm">
+      브라우저가 비디오 태그를 지원하지 않는 경우 이 텍스트가 표시됩니다.
+    
+      브라우저가 비디오 태그를 지원하지 않는 경우 이 텍스트가 표시
+</video>
+  </main>
+  <footer>
+    <p>&copy; 2024 My Website</p>
+  </footer>
+  <script>
+    d
+
+    document.addEventListener('DOMContentLoaded', (event) => {
+      const video = document.getElementById('myVideo');
+      video.volume = 0.3;
+    });
+  </script>
+</body>
+</html>
